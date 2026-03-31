@@ -1,13 +1,39 @@
-# kartheek-s
+# Hey, I'm Kartheek 👋
 
-## Intro
-Class 12 student building practical Python projects and research projects (including AI in education), sharing clean, easy‑to‑run work with clear documentation.
-Focused on learning by shipping small, useful apps and well‑organized studies, with simple READMEs, screenshots, and reproducible steps.
-Open to feedback, collaboration, and beginner‑friendly internships; selected projects are pinned and easy to review on the profile.
+🎯 Aspiring AI/ML Engineer  
+🚀 Building towards AI startups & long-term AGI goals  
 
-## Skills
-- Python for scripting and small CLI apps; basics of structuring projects for readability and reuse.
-- SQL/MySQL for CRUD, simple joins, and compact reports; comfortable connecting Python to databases.
-- Research workflow: question framing, literature scan/notes, simple data collection/analysis, and writing in Markdown with citations.
-- Git and GitHub: version control, clear READMEs, pinned repositories, and a profile README that highlights key work.
-- Tooling: PyCharm/VS Code, virtual environments, and requirements.txt for reliable local setup.
+---
+
+## 🧠 Currently Learning
+- Python 
+- Problem Solving
+- Git & GitHub
+
+---
+
+## 📌 Goals (2026)
+- Master Python & DSA
+- Build AI Projects
+- Get Internship by 2nd/3rd year
+
+---
+
+## 🔧 Tech Stack (learning phase)
+- Python 🐍
+- SQL 🗄️
+- Git & GitHub
+
+---
+
+## 📈 Progress Log
+- Day 1: Started Python + GitHub
+
+---
+
+## 📫 Connect with me
+- LinkedIn: (add later)
+
+---
+
+> “Building something meaningful, step by step.”
