@@ -32,7 +32,7 @@
 ---
 
 ## 📫 Connect with me
-- LinkedIn: (add later)
+- LinkedIn: https://www.linkedin.com/in/kartheek-somashekar-7ba079360?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
